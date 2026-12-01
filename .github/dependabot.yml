@@ -12,13 +12,9 @@ updates:
   - package-ecosystem: "cargo"
     directories:
       - "/"
-      - "/examples"
     schedule:
       interval: "weekly"
     groups:
       cargo:
         patterns:
           - "*"
-    ignore:
-      - dependency-name: "spinning_top"
-        versions: [">=0.4"]

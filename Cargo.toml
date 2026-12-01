@@ -5,7 +5,6 @@ edition = "2024"
 rust-version = "1.85"
 description = "Boundary box operations on rectilinear grids with arbitrary unit systems."
 license = "Apache-2.0"
-homepage = "https://animagram-jp.github.io/rectgrid/"
 repository = "https://github.com/animagram-jp/rectgrid"
 readme = "README.md"
 keywords = ["layout", "grid", "bbox", "geometry", "no-std"]
