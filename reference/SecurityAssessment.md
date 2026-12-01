@@ -8,7 +8,6 @@ Review this document before each release, together with the [quality checklist](
 | Item | Content |
 |-|-|
 | Library | The crate `rectgrid` (`src/`). `no_std`, no `unsafe`, no input or output. The only dependency is `libm`. |
-| Demo | `examples/`, compiled to wasm32 and served by GitHub Pages. |
 | Pipeline | `.github/workflows/`. Publishing to crates.io authenticates through OIDC. |
 
 ## Actor
@@ -17,7 +16,7 @@ Review this document before each release, together with the [quality checklist](
 |-|-|-|
 | Calling application | Trusted for the definitions, untrusted for the values. | Defines a unit system (origin and increment functions), then passes coordinates and boundary boxes. |
 | End user of the application | Untrusted. | Produces the coordinates (pointer position, drag distance) that the application passes in. |
-| Pipeline | Trusted. | Tests, publishes the crate, deploys the demo. |
+| Pipeline | Trusted. | Tests, publishes the crate. |
 
 ## Problem
 

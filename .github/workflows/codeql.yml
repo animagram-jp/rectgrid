@@ -23,7 +23,7 @@ jobs:
         strategy:
             fail-fast: false
             matrix:
-                language: ${{ fromJSON(github.ref_type == 'tag' && '["rust"]' || (github.event_name == 'push' || github.event_name == 'pull_request') && '["actions", "javascript-typescript"]' || '["actions", "javascript-typescript", "rust"]') }}
+                language: ${{ fromJSON(github.ref_type == 'tag' && '["rust"]' || (github.event_name == 'push' || github.event_name == 'pull_request') && '["actions"]' || '["actions", "rust"]') }}
         steps:
             - name: "git checkout"
               uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

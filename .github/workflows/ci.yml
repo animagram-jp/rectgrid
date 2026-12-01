@@ -50,23 +50,13 @@ jobs:
               uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
             - name: "install nightly rustfmt and clippy"
-              run: rustup toolchain install nightly --profile minimal --component rustfmt,clippy --target wasm32-unknown-unknown
+              run: rustup toolchain install nightly --profile minimal --component rustfmt,clippy
 
             - name: "cargo fmt"
               run: cargo +nightly fmt --check
 
             - name: "cargo clippy"
               run: cargo +nightly clippy --all-features --all-targets
-
-            - name: "cargo fmt (examples)"
-              working-directory: "./examples"
-              run: cargo +nightly fmt --check
-
-            - name: "cargo clippy (examples)"
-              working-directory: "./examples"
-              run: |
-                  cargo +nightly clippy --locked --all-targets
-                  cargo +nightly clippy --locked --all-targets --target wasm32-unknown-unknown
 
             - name: "cargo doc"
               run: cargo doc --all-features --no-deps
@@ -107,10 +97,6 @@ jobs:
               run: |
                   cargo test --doc --all-features
                   cargo +nightly llvm-cov --branch --lib --tests --all-features --lcov --output-path lcov.info
-
-            - name: "cargo test (examples)"
-              working-directory: "./examples"
-              run: cargo test --locked
 
             - name: "upload coverage"
               uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
