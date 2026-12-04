@@ -22,8 +22,6 @@ rectgrid = { version = "0.4", features = ["geometry"] }
 
 [English](#rectgrid) | [日本語](#ja)
 
----
-
 ## Version
 
 | Version | Status    | Date       | Description |
@@ -37,14 +35,10 @@ rectgrid = { version = "0.4", features = ["geometry"] }
 
 This project adheres to [Semantic Versioning](https://semver.org/).
 
----
-
 ## Coordinate system
 
 - When treating rectgrid's x and y as 2D coordinates, x is the axis that becomes the width in the viewport, y is the height direction, and the origin (0,0) is the top-left corner.
 - Px passed into a function from outside this crate is global (an external coordinate not yet corrected for origin, e.g. a viewport coordinate); each function subtracts origin internally to make it local. Px derived from a boundary box (base/offset) — the return value of `unit_to_px`, and anything built on it such as `hit_test`/`*_as_px` results — is always local (origin=0 as the reference). If such a value is passed back across a `RectGrid` boundary, treat it as local px.
-
----
 
 ## Public ports
 
@@ -57,8 +51,6 @@ The reference for every public item, with its contract and a runnable example, i
 |            | `corner_test`, `drag_resize`, `drag_translate`, `snap_bbox_to_unit`, `snap_point_to_unit` |
 | `geometry` | `Line<D>`, `Circle<D>`, `Ellipse<D>`, `Polygon<D>`, `PointOnGeometry<D>` |
 |            | `as_on_line`, `as_on_circle`, `as_on_ellipse`, `as_on_polygon` |
-
----
 
 # Ja
 

@@ -1,16 +1,14 @@
-# Security Assessment
-
 The most likely and the most impactful security problems of this software, and how each is handled.
 Review this document before each release, together with the [quality checklist](https://github.com/animagram-jp/.github/blob/main/quality_checklist/README.md).
 
-## Scope
+# Scope
 
 | Item | Content |
 |-|-|
 | Library | The crate `rectgrid` (`src/`). `no_std`, no `unsafe`, no input or output. The only dependency is `libm`. |
 | Pipeline | `.github/workflows/`. Publishing to crates.io authenticates through OIDC. |
 
-## Actor
+# Actor
 
 | Actor | Trust | Action |
 |-|-|-|
@@ -18,7 +16,7 @@ Review this document before each release, together with the [quality checklist](
 | End user of the application | Untrusted. | Produces the coordinates (pointer position, drag distance) that the application passes in. |
 | Pipeline | Trusted. | Tests, publishes the crate. |
 
-## Problem
+# Problem
 
 | Problem | Likelihood | Impact | Handling |
 |-|-|-|-|
