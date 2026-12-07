@@ -5,15 +5,18 @@ updates:
     directory: "/" # .github/workflows/*.yml
     schedule:
       interval: "weekly"
+    commit-message:
+      prefix: "update(dependency)"
     groups:
       github-actions:
         patterns:
           - "*"
   - package-ecosystem: "cargo"
-    directories:
-      - "/"
+    directory: "/" # ./
     schedule:
       interval: "weekly"
+    commit-message:
+      prefix: "update(dependency)"
     groups:
       cargo:
         patterns:
