@@ -42,15 +42,20 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## Public ports
 
-The reference for every public item, with its contract and a runnable example, is the crate documentation: https://docs.rs/rectgrid
-
-| Module | Item |
+| Feature | Item |
 |-|-|
-| `rectgrid` | `Value<Tag>`, `PxTag`, `UnitTag`, `ParameterTag`, `Px`, `Unit`, `Parameter`, `Point<D>` |
-|            | `BBox<D>`, `Error`, `StepFn`, `DefaultSteps`, `IncrementFunction<P>`, `Accumulator<P>`, `RectGrid<D, P>` |
-|            | `corner_test`, `drag_resize`, `drag_translate`, `snap_bbox_to_unit`, `snap_point_to_unit` |
-| `geometry` | `Line<D>`, `Circle<D>`, `Ellipse<D>`, `Polygon<D>`, `PointOnGeometry<D>` |
-|            | `as_on_line`, `as_on_circle`, `as_on_ellipse`, `as_on_polygon` |
+| `default`  | `Error` |
+|            | `Value<Tag>`, `PxTag`, `UnitTag`, `ParameterTag`, `Px`, `Unit`, `Parameter`, `Point<D>` |
+|            | `StepFn`, `DefaultSteps`, `IncrementFunction<P>`, `Accumulator<P>` |
+|            | `RectGrid<D, P>` |
+|            | `BBox<D>` |
+|            | `corner_test`, `drag_resize`, `drag_translate` |
+|            | `snap_bbox_to_unit`, `snap_point_to_unit` |
+| `geometry` | `PointOnGeometry<D>` |
+|            | `Line<D>`, `as_on_line` |
+|            | `Circle<D>`, `as_on_circle` |
+|            | `Ellipse<D>`, `as_on_ellipse` |
+|            | `Polygon<D>`, `as_on_polygon` |
 
 # Ja
 
